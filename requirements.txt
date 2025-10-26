@@ -1,0 +1,5 @@
+datasets>=2.14.0
+transformers>=4.30.0
+gradio>=4.44.0
+numpy>=1.24.0
+pandas>=2.0.0
