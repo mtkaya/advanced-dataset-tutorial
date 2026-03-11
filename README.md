@@ -1,6 +1,6 @@
 ---
 title: Advanced Dataset Tutorial - Hugging Face Datasets İleri Seviye
-emoji: 📚
+emoji:
 colorFrom: blue
 colorTo: purple
 sdk: gradio
@@ -9,12 +9,12 @@ app_file: space/app.py
 pinned: false
 license: mit
 tags:
-  - datasets
-  - tutorial
-  - nlp
-  - machine-learning
-  - data-processing
-  - Turkish
+ - datasets
+ - tutorial
+ - nlp
+ - machine-learning
+ - data-processing
+ - Turkish
 ---
 
 # Advanced Dataset Tutorial - Hugging Face Datasets İleri Seviye
@@ -27,7 +27,7 @@ Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak i
 
 ## Modüller
 
-### 1️⃣ Büyük Ölçekli Datasets
+### 1⃣ Büyük Ölçekli Datasets
 - **Streaming ile büyük veri işleme** (750GB+ datasets)
 - **Memory-efficient preprocessing**
 - **Batch processing optimizasyonu** (2.3x hızlandırma)
@@ -36,12 +36,12 @@ Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak i
 - **Dataset sharding ve distributed training**
 
 **Performans Kazanımları:**
-- ⚡ Batch processing: 2.3x daha hızlı
-- 💾 Cache kullanımı: 12.1x daha hızlı
-- 🚀 Multi-processing: 64x daha hızlı
-- 📦 Generator pattern: Minimal RAM kullanımı
+- Batch processing: 2.3x daha hızlı
+- Cache kullanımı: 12.1x daha hızlı
+- Multi-processing: 64x daha hızlı
+- Generator pattern: Minimal RAM kullanımı
 
-### 2️⃣ Domain-Specific Datasets
+### 2⃣ Domain-Specific Datasets
 - **Bilimsel makaleler** (arXiv, PubMed style)
 - **Kod datasets** (6 programlama dili)
 - **Finansal analiz** (sentiment + market data)
@@ -49,12 +49,12 @@ Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak i
 - **Cross-domain integration** (3 çözüm yöntemi)
 
 **Üretilen Datasets:**
-- 🔬 2,000 bilimsel makale
-- 💻 2,000 kod örneği
-- 💰 2,000 finansal kayıt
-- 🏥 2,000 tıbbi kayıt
+- 2,000 bilimsel makale
+- 2,000 kod örneği
+- 2,000 finansal kayıt
+- 2,000 tıbbi kayıt
 
-### 3️⃣ İleri Teknikler
+### 3⃣ İleri Teknikler
 - **Custom Data Collators** (3 farklı tip)
 - **Advanced Feature Extraction** (10+ feature)
 - **Preprocessing Pipelines** (modular & reusable)
@@ -64,12 +64,12 @@ Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak i
 - **Active Learning integration**
 
 **Teknikler:**
-- 📦 Simple, Padding, Advanced Collators
-- 🔧 Feature Engineering Pipeline
-- 🎲 Smart Data Augmentation
-- 📊 Diversity & Uncertainty Sampling
+- Simple, Padding, Advanced Collators
+- Feature Engineering Pipeline
+- Smart Data Augmentation
+- Diversity & Uncertainty Sampling
 
-### 4️⃣ Özel Görevler İçin Datasets
+### 4⃣ Özel Görevler İçin Datasets
 - **Question Answering** (SQuAD-style)
 - **Summarization** (CNN/DailyMail)
 - **Named Entity Recognition** (BIO tagging)
@@ -78,11 +78,11 @@ Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak i
 - **Multi-Task Learning**
 
 **Task-Specific Datasets:**
-- ❓ 200 QA pairs + 100 multiple choice
-- 📝 100 summarization pairs
-- 🏷️ 100 NER annotated sentences
-- 😊 300 sentiment reviews
-- 📊 200 topic classification
+- 200 QA pairs + 100 multiple choice
+- 100 summarization pairs
+- 100 NER annotated sentences
+- 300 sentiment reviews
+- 200 topic classification
 
 ## Hızlı Başlangıç
 
@@ -137,28 +137,28 @@ advanced-dataset-tutorial/
 ## Öğrenme Yolu
 
 ### Başlangıç Seviyesi
-1. ✅ Bölüm 1: Büyük Ölçekli Datasets
-   - Streaming basics
-   - Batch processing
-   - Memory management
+1. Bölüm 1: Büyük Ölçekli Datasets
+ - Streaming basics
+ - Batch processing
+ - Memory management
 
 ### Orta Seviye
-2. ✅ Bölüm 2: Domain-Specific Datasets
-   - Scientific data
-   - Code datasets
-   - Cross-domain integration
+2. Bölüm 2: Domain-Specific Datasets
+ - Scientific data
+ - Code datasets
+ - Cross-domain integration
 
 ### İleri Seviye
-3. ✅ Bölüm 3: İleri Teknikler
-   - Custom collators
-   - Pipeline patterns
-   - Advanced sampling
+3. Bölüm 3: İleri Teknikler
+ - Custom collators
+ - Pipeline patterns
+ - Advanced sampling
 
 ### Uzman Seviye
-4. ✅ Bölüm 4: Özel Görevler
-   - Task-specific preprocessing
-   - Quality metrics
-   - Multi-task learning
+4. Bölüm 4: Özel Görevler
+ - Task-specific preprocessing
+ - Quality metrics
+ - Multi-task learning
 
 ## Performans Metrikleri
 
@@ -280,14 +280,14 @@ Bu eğitim materyali, Hugging Face Datasets kullanıcıları için pratik ve uyg
 
 ## Bağlantılar
 
-- 🌐 [Hugging Face Space](https://huggingface.co/spaces/tugrulkaya/advanced-dataset-tutorial)
-- 📊 [Datasets](https://huggingface.co/datasets/tugrulkaya/advanced-dataset-tutorial)
-- 💬 [Discussions](https://huggingface.co/spaces/tugrulkaya/advanced-dataset-tutorial/discussions)
+- [Hugging Face Space](https://huggingface.co/spaces/tugrulkaya/advanced-dataset-tutorial)
+- [Datasets](https://huggingface.co/datasets/tugrulkaya/advanced-dataset-tutorial)
+- [Discussions](https://huggingface.co/spaces/tugrulkaya/advanced-dataset-tutorial/discussions)
 
 ---
 
 **⭐ Beğendiyseniz yıldız vermeyi unutmayın!**
 
-**🔄 Güncellemeler için takip edin!**
+** Güncellemeler için takip edin!**
 
-**💬 Sorularınız için Discussion açın!**
+** Sorularınız için Discussion açın!**
