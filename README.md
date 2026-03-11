@@ -17,15 +17,15 @@ tags:
   - Turkish
 ---
 
-# 📚 Advanced Dataset Tutorial - Hugging Face Datasets İleri Seviye
+# Advanced Dataset Tutorial - Hugging Face Datasets İleri Seviye
 
 Hugging Face Datasets kütüphanesi ile ileri seviye veri işleme teknikleri için kapsamlı Türkçe eğitim materyali.
 
-## 🎯 Proje Hakkında
+## Proje Hakkında
 
 Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak isteyenler için hazırlanmış kapsamlı bir eğitim serisidir. 4 ana modül ve 20+ pratik örnek içerir.
 
-## 📖 Modüller
+## Modüller
 
 ### 1️⃣ Büyük Ölçekli Datasets
 - **Streaming ile büyük veri işleme** (750GB+ datasets)
@@ -84,7 +84,7 @@ Bu proje, Hugging Face Datasets kütüphanesini profesyonel düzeyde kullanmak i
 - 😊 300 sentiment reviews
 - 📊 200 topic classification
 
-## 🚀 Hızlı Başlangıç
+## Hızlı Başlangıç
 
 ### Online Demo (Gradio)
 ```bash
@@ -100,7 +100,7 @@ from datasets import load_dataset
 dataset = load_dataset("tugrulkaya/advanced-dataset-tutorial")
 ```
 
-## 💻 Kurulum
+## Kurulum
 
 ```bash
 # Gerekli kütüphaneler
@@ -110,7 +110,7 @@ pip install datasets transformers numpy pandas
 pip install gradio  # İnteraktif demo için
 ```
 
-## 📂 Proje Yapısı
+## Proje Yapısı
 
 ```
 advanced-dataset-tutorial/
@@ -134,7 +134,7 @@ advanced-dataset-tutorial/
 └── README.md                       # Bu dosya
 ```
 
-## 🎓 Öğrenme Yolu
+## Öğrenme Yolu
 
 ### Başlangıç Seviyesi
 1. ✅ Bölüm 1: Büyük Ölçekli Datasets
@@ -160,7 +160,7 @@ advanced-dataset-tutorial/
    - Quality metrics
    - Multi-task learning
 
-## 📊 Performans Metrikleri
+## Performans Metrikleri
 
 | Teknik | Performans Artışı | Kullanım Senaryosu |
 |--------|-------------------|-------------------|
@@ -170,7 +170,7 @@ advanced-dataset-tutorial/
 | Dynamic Batching | 40% padding azalması | Training efficiency |
 | Data Augmentation | 3x veri artışı | Class imbalance |
 
-## 🔧 Best Practices
+## Best Practices
 
 ### Memory Efficiency
 ```python
@@ -204,7 +204,7 @@ def normalize(example, domain):
 combined = concatenate_datasets([ds1, ds2])  # ArrowTypeError!
 ```
 
-## 🎯 Kullanım Örnekleri
+## Kullanım Örnekleri
 
 ### 1. Büyük Dataset İşleme
 ```python
@@ -242,14 +242,14 @@ def augment(example):
 augmented_dataset = dataset.map(augment)
 ```
 
-## 📈 İstatistikler
+## İstatistikler
 
 - **Toplam Kod Satırı**: 5,000+
 - **Örnek Sayısı**: 20,000+
 - **Teknik Sayısı**: 50+
 - **Best Practices**: 100+
 
-## 🤝 Katkıda Bulunma
+## Katkıda Bulunma
 
 Bu proje açık kaynaklıdır ve katkılara açıktır!
 
@@ -259,26 +259,26 @@ Bu proje açık kaynaklıdır ve katkılara açıktır!
 4. Push edin (`git push origin feature/amazing`)
 5. Pull Request açın
 
-## 📝 Lisans
+## Lisans
 
 MIT License - detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
-## 👨‍💻 Yazar
+## ‍ Yazar
 
 Bu eğitim materyali, Hugging Face Datasets kullanıcıları için pratik ve uygulanabilir bilgi sağlamak amacıyla hazırlanmıştır.
 
-## 🙏 Teşekkürler
+## Teşekkürler
 
 - Hugging Face ekibine harika `datasets` kütüphanesi için
 - Açık kaynak topluluğuna sürekli katkıları için
 
-## 📚 Kaynaklar
+## Kaynaklar
 
 - [Hugging Face Datasets Documentation](https://huggingface.co/docs/datasets)
 - [Hugging Face Hub](https://huggingface.co/datasets)
 - [Apache Arrow](https://arrow.apache.org/)
 
-## 🔗 Bağlantılar
+## Bağlantılar
 
 - 🌐 [Hugging Face Space](https://huggingface.co/spaces/tugrulkaya/advanced-dataset-tutorial)
 - 📊 [Datasets](https://huggingface.co/datasets/tugrulkaya/advanced-dataset-tutorial)
